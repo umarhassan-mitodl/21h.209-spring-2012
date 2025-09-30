@@ -1,0 +1,65 @@
+{
+  "term": "Spring",
+  "year": "2012",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "History",
+      "American History"
+    ],
+    [
+      "Social Science",
+      "Political Science",
+      "American Politics"
+    ],
+    [
+      "Humanities",
+      "History",
+      "Military History"
+    ],
+    [
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy"
+    ]
+  ],
+  "legacy_uid": "1ca4458a-dd22-8379-17e8-2aec604010b4",
+  "instructors": {
+    "content": [
+      "3adb03b8-ce50-00b1-bee0-2cb32d87ad92"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "1393ce67-8118-3036-2d76-a072389f7621",
+    "website": "21h-209-america-in-depression-and-war-spring-2012"
+  },
+  "course_title": "America in Depression and War",
+  "hide_download": true,
+  "course_description": "This course focuses on the Great Depression and World War II and how they led to a major reordering of American politics and society. We will examine how ordinary people experienced these crises and how those experiences changed their outlook on politics and the world around them.\n",
+  "department_numbers": [
+    "21H"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "21H.209",
+  "course_image_thumbnail": {
+    "content": "5994e21e-a135-fe59-164d-7940bebf580b",
+    "website": "21h-209-america-in-depression-and-war-spring-2012"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Written Assignments"
+  ],
+  "site_uid": "b3ea873e-78c1-438b-a85e-9ea9662b2df7",
+  "site_short_id": "21h.209-spring-2012",
+  "site_url_path": "courses/21h-209-america-in-depression-and-war-spring-2012",
+  "title": "Course Metadata"
+}
