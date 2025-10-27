@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides a course bibliography and the schedule of readings
   by session and topic.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -11,9 +9,9 @@ title: Readings
 uid: 0215a6a0-aa7c-f886-06a7-7c8dec7eafbf
 ---
 
-\[Galbraith\] = Galbraith, John Kenneth. _The Great Crash of 1929_. Mariner Books, 1997. ISBN: 9780395859995. \[Preview with [Google Books](http://books.google.com/books?id=l-xRKtKEpTwC&pg=PAfrontcover#v=onepage)\]
+\[Galbraith\] = Galbraith, John Kenneth. _The Great Crash of 1929_. Mariner Books, 1997. ISBN: 9780395859995. \[Preview with {{% resource_link "1272a785-f94a-47a7-8953-43969aecbe5c" "Google Books" %}}\]
 
-\[McElvaine\] = McElvaine, Robert. _Down and Out in the Great Depression_. The University of North Carolina Press, 2007. ISBN: 9780807858912. \[Preview with [Google Books](http://books.google.com/books?id=TlujOWvpweYC&pg=PAfrontcover#v=onepage)\]
+\[McElvaine\] = McElvaine, Robert. _Down and Out in the Great Depression_. The University of North Carolina Press, 2007. ISBN: 9780807858912. \[Preview with {{% resource_link "4a3c1114-2cbc-4c79-87a5-0d378a264c78" "Google Books" %}}\]
 
 \[Brinkley\] = Brinkley, Alan. _Voices of Protest_. Vintage, 1983. ISBN: 9780394716282.
 

@@ -5,8 +5,6 @@ description: 'This resource contains information about down and out in the great
 file: /courses/21h-209-america-in-depression-and-war-spring-2012/9701bf03f0e7872cec25737e16a181f0_MIT21H_209S12_downout.pdf
 file_size: 28339
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

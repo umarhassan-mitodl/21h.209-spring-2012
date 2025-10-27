@@ -4,8 +4,6 @@ description: This resource contains information about galbraith, the great crash
 file: /courses/21h-209-america-in-depression-and-war-spring-2012/7fcead600a0be37cc1bc6818b92a376e_MIT21H_209S12_galbraith.pdf
 file_size: 32341
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
